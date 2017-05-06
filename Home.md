@@ -1,4 +1,4 @@
 Welcome to the advancerh wiki!
 
 
-![](http://ap.imagensbrasil.org/image/jKSEmf)
+![](https://www.dropbox.com/s/0antfewkusnqxcy/advanrh.jpg?dl=0)
